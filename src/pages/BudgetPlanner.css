@@ -1,0 +1,184 @@
+.budget-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.budget-grid {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: var(--space-xxl);
+}
+
+.title-with-icon {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.primary-icon {
+  color: var(--primary);
+}
+
+.budget-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+}
+
+.budget-card {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.budget-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.budget-inputs {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--surface-border);
+}
+
+.budget-inputs input {
+  background: transparent;
+  border: none;
+  color: var(--text);
+  width: 80px;
+  outline: none;
+  font-weight: 600;
+  text-align: right;
+}
+
+.progress-stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8125rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-muted);
+}
+
+.progress-bar {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: var(--radius-full);
+}
+
+.progress-fill.warning { background: var(--warning); }
+.progress-fill.over { background: var(--error); }
+.progress-fill.goal { background: var(--success); }
+
+.over-budget-hint {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--error);
+  font-size: 0.75rem;
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+/* Goals */
+.goals-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+
+.goal-card {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+}
+
+.goal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.delete-goal {
+  font-size: 0.75rem;
+  color: var(--error);
+  opacity: 0.6;
+}
+
+.delete-goal:hover {
+  opacity: 1;
+}
+
+.goal-amounts {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.deadline {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 0.5rem;
+}
+
+.goal-form {
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.goal-form input {
+  padding: 0.75rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--surface-border);
+  color: var(--text);
+  border-radius: var(--radius-sm);
+  outline: none;
+}
+
+.btn-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--primary);
+}
+
+.empty-goals {
+  text-align: center;
+  padding: var(--space-xxl) var(--space-md);
+  color: var(--text-muted);
+  border: 1px dashed var(--surface-border);
+  border-radius: var(--radius-lg);
+}
+
+@media (max-width: 1000px) {
+  .budget-grid {
+    grid-template-columns: 1fr;
+  }
+}

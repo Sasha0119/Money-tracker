@@ -1,0 +1,91 @@
+.expense-card-item {
+  display: grid;
+  grid-template-columns: 40px 2fr 1fr 1fr 100px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--surface-border);
+  background: transparent;
+  margin-bottom: 0;
+  border-radius: 0;
+}
+
+.expense-card-item:hover {
+  background: var(--glass-bg);
+  transform: none;
+}
+
+.card-left {
+  display: contents;
+}
+
+.icon-circle {
+  width: 32px;
+  height: 32px;
+  background: var(--glass-bg);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  grid-column: 1;
+}
+
+.details {
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+.details h4 {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.details .date {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.card-right {
+  display: contents;
+}
+
+.amount {
+  grid-column: 4;
+  text-align: right;
+  font-weight: 600;
+  color: var(--text);
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.category-label {
+  grid-column: 3;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  background: var(--glass-bg);
+  border: 1px solid var(--surface-border);
+  width: fit-content;
+  color: var(--text-secondary);
+}
+
+.actions {
+  grid-column: 5;
+  justify-content: flex-end;
+  display: flex;
+  gap: 8px;
+}
+
+.icon-btn {
+  width: 24px;
+  height: 24px;
+  opacity: 0.5;
+}
+
+.icon-btn:hover {
+  opacity: 1;
+}

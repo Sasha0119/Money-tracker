@@ -1,0 +1,169 @@
+.dashboard-container {
+  max-width: 100%;
+}
+
+.dashboard-header {
+  height: 72px;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--surface-border);
+  margin-bottom: 0;
+}
+
+.dashboard-header h1 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: none;
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+  transform: none;
+}
+
+/* Dashboard Grid - Following the theme's 3-column grid */
+.dashboard-grid {
+  padding: 32px 40px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.stats-grid {
+  display: contents; /* Use the parent grid */
+}
+
+.card, .stat-card, .chart-section, .ai-insights, .transactions-section, .upcoming-bills {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.stat-card {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.stat-icon-wrapper {
+  display: none; /* Hide icons in stat cards as per theme */
+}
+
+.stat-info .text-muted {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.stat-info h3 {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+.stat-info .trend {
+  font-size: 12px;
+}
+
+/* Overrides for specific sections */
+.main-panel {
+  display: contents;
+}
+
+.chart-section {
+  grid-column: span 2;
+  height: 100%;
+}
+
+.ai-insights {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(37, 99, 235, 0.02) 100%);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.ai-icon {
+  display: none;
+}
+
+.transactions-section {
+  grid-column: span 3;
+}
+
+.section-header {
+  margin-bottom: 24px;
+}
+
+.section-header h3 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+}
+
+.side-panel {
+  display: contents;
+}
+
+.search-box {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  padding: 8px 16px;
+  border-radius: 20px;
+  width: 300px;
+}
+
+.insight-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--surface-border);
+  padding: 16px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.insight-card p b, .insight-card p span {
+  color: white;
+  font-weight: 600;
+}
+
+.quick-btn {
+  background: var(--glass-bg);
+  border: 1px solid var(--surface-border);
+  font-size: 12px;
+}
+
+/* Loading Shimmer */
+.loading-shimmer .shimmer-line {
+  height: 60px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.05), transparent);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  margin-bottom: 0.5rem;
+  border-radius: var(--radius-md);
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@media (max-width: 1200px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}

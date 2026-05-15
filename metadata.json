@@ -1,0 +1,6 @@
+{
+  "name": "Smart Expense Analyzer",
+  "description": "An AI-powered professional fintech dashboard for tracking expenses, managing budgets, and gaining financial insights with a premium glassmorphic UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Financial Insights", "Monthly Analytics", "Budget Planning", "Savings Goals"]
+}
